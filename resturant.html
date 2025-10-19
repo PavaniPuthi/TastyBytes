@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8" />
+    <title>Tasty Bytes</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous"/>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/ac42c3b1f7.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="resturant.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#heroSection">
+          <img
+            src="/images/TastyBytes.png"
+            class="Tasty-bytes-logo"
+          />
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ml-auto">
+            <a class="nav-link active" id="navItem1" href="#wcuSection">
+              Why Choose Us?
+              <span class="sr-only">(current)</span>
+            </a>
+            <a class="nav-link" href="#exploreMenuSection" id="navItem2">Taste the Menu</a>
+            <a class="nav-link" href="#deliveryPaymentSection" id="navItem3">Delivery & Payment</a>
+            <a class="nav-link" href="#followUsSection" id="navItem4">Follow Us</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="banner-section-bg-container d-flex justify-content-center flex-column" id="heroSection">
+      <div class="text-center">
+        <h1 class="banner-heading mb-3">Get Delicious Food Anytime</h1>
+        <p class="banner-caption mb-4">Eat Smart & Healthy</p>
+       
+         <a class="nav-link" href="#exploreMenuSection" > <button class="custom-button">View Menu</button></a>
+        <a class="nav-link" href="#exploreMenuSection" > <button class="custom-outline-button">Order Now</button></a>
+      </div>
+    </div>
+    <div class="wcu-section pt-5 pb-5" id="wcuSection">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <h1 class="wcu-section-heading">Why Choose Us?</h1>
+            <p class="wcu-section-description">
+              We use both original recipes and classic versions of famous food
+              items.
+            </p>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="wcu-card p-3 mb-3">
+              <img
+                src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/food-serve.png"
+                class="wcu-card-image"
+              />
+              <h1 class="wcu-card-title mt-3">Food Service</h1>
+              <p class="wcu-card-description">
+                Experience fine dining at the comfort of your home. All our
+                orders are carefully packed and arranged to give you the nothing
+                less than perfect.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="wcu-card p-3 mb-3">
+              <img
+                src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/fruits-img.png"
+                class="wcu-card-image"
+              />
+              <h1 class="wcu-card-title mt-3">Fresh Food</h1>
+              <p class="wcu-card-description">
+                The Fresh Food group provides fresh-cut fruits and vegetables
+                directly picked from our partner farms and farm houses so that
+                you always get them tree to plate.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="wcu-card p-3 mb-3">
+              <img
+                src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/offers-img.png"
+                class="wcu-card-image"
+              />
+              <h1 class="wcu-card-title mt-3">Best Offers</h1>
+              <p class="wcu-card-description">
+                Food Coupons & Offers upto
+                <span class="offers">50% OFF</span>
+                and Exclusive Promo Codes on All Online Food Orders.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="explore-menu-section pt-5 pb-5" id="exploreMenuSection">
+  <div class="container">
+    <div class="row">
+      <div class="col-12">
+        <h1 class="menu-section-heading">Taste the Menu</h1>
+      </div>
+
+      <!-- Menu Cards -->
+      <div class="col-12 col-md-6 col-lg-3 d-flex">
+        <div class="menu-item-card shadow p-3 d-flex flex-column h-100">
+          <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-ginger-fried-img.png" class="menu-item-image w-100 mb-3"/>
+          <h1 class="menu-card-title">Non-Veg Starters</h1>
+          <p class="flex-grow-1">Delicious spicy starters cooked with love.</p>
+          <a href="#" class="menu-item-link mt-auto" data-toggle="modal" data-target="#menuModalNonVegStarters">View All &rarr;</a>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-3 d-flex">
+        <div class="menu-item-card shadow p-3 d-flex flex-column h-100">
+          <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-veg-starters-img.png" class="menu-item-image w-100 mb-3"/>
+          <h1 class="menu-card-title">Veg Starters</h1>
+          <p class="flex-grow-1">Fresh vegetarian delights for your taste buds.</p>
+          <a href="#" class="menu-item-link mt-auto" data-toggle="modal" data-target="#menuModalVegStarters">View All &rarr;</a>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-3 d-flex">
+        <div class="menu-item-card shadow p-3 d-flex flex-column h-100">
+          <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-soup-img.png" class="menu-item-image w-100 mb-3"/>
+          <h1 class="menu-card-title">Soups</h1>
+          <p class="flex-grow-1">Warm and comforting soups for every season.</p>
+          <a href="#" class="menu-item-link mt-auto" data-toggle="modal" data-target="#menuModalSoups">View All &rarr;</a>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-3 d-flex">
+        <div class="menu-item-card shadow p-3 d-flex flex-column h-100">
+          <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-grilled-seafood-img.png" class="menu-item-image w-100 mb-3"/>
+          <h1 class="menu-card-title">Fish & Sea Food</h1>
+          <p class="flex-grow-1">Freshly grilled seafood, straight from the ocean.</p>
+          <a href="#" class="menu-item-link mt-auto" data-toggle="modal" data-target="#menuModalFishSeafood">View All &rarr;</a>
+        </div>
+      </div>
+     <div class="col-12 col-md-6 col-lg-3 d-flex">
+            <div class="menu-item-card shadow p-3 d-flex flex-column h-100">
+              <img
+                src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-hyderabadi-biryani-img.png"
+                class="menu-item-image w-100"
+              />
+              <h1 class="menu-card-title">Main Course</h1>
+<p class="flex-grow-1">Hearty dishes crafted to satisfy every craving, served with love.</p>
+               <a href="#" class="menu-item-link mt-auto" data-toggle="modal" data-target="#menuModalMainCourse">View All &rarr;</a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3 d-flex">
+            <div class="menu-item-card shadow p-3 d-flex flex-column h-100">
+              <img
+                src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-mushroom-noodles-img.png"
+                class="menu-item-image w-100"
+              />
+              <h1 class="menu-card-title">Noodles</h1>
+<p class="flex-grow-1">Savory, perfectly tossed noodles with fresh vegetables and sauces.</p>
+               <a href="#" class="menu-item-link mt-auto" data-toggle="modal" data-target="#menuModalNoodles">View All &rarr;</a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3 d-flex">
+            <div class="menu-item-card shadow p-3 d-flex flex-column h-100">
+              <img
+                src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-gluten-img.png"
+                class="menu-item-image w-100"
+              />
+              <h1 class="menu-card-title">Salads</h1>
+<p class="flex-grow-1">Crisp, refreshing salads bursting with color and flavor.</p>
+              <a href="#" class="menu-item-link mt-auto" data-toggle="modal" data-target="#menuModalSalads">View All &rarr;</a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3 d-flex">
+            <div class="menu-item-card shadow p-3 d-flex flex-column h-100">
+              <img
+                src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-coffee-bourbon-img.png"
+                class="menu-item-image w-100"
+              />
+              <h1 class="menu-card-title">Desserts</h1>
+<p class="flex-grow-1">Decadent sweets to end your meal on a delightful note.</p>
+              <a href="#" class="menu-item-link mt-auto" data-toggle="modal" data-target="#menuModalDesserts">View All &rarr;</a>
+            </div>
+          </div>
+      
+
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="menuModalNonVegStarters" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Non-Veg Starters</h5>
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="row">
+          <div class="col-6 col-md-4 mb-3"><img src="https://www.zaiqathespicestore.com/cdn/shop/products/chicken65-free.png?v=1714742169&width=1445" class="w-100 menu-modal-img mb-1"/><h6>Chicken 65</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://media.istockphoto.com/id/501027041/photo/behrai-kabab-1.jpg?s=612x612&w=0&k=20&c=T5d7Aa29Xao8Hf60-nMJ09ca6bEO0kKRjjHZQIxxsso=" class="w-100 mb-1 menu-modal-img"/><h6>Mutton Kebab</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://deliciouslyindian.net/wp-content/uploads/2025/09/IMG_8488-scaled.jpg" class="w-100 mb-1 menu-modal-img"/><h6>Prawn Fry</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://dishnthekitchen.com/wp-content/uploads/2024/09/squareHotHoneyWings-735x735.jpg" class="w-100 mb-1 menu-modal-img"/><h6>Chicken Wings</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://t4.ftcdn.net/jpg/01/87/96/81/360_F_187968140_zszOYLGvUlWJMkPo3PKRKIoLzDL781Tx.jpg" class="w-100 mb-1 menu-modal-img"/><h6>Fish Fingers</h6></div>
+        </div>
+      </div>
+      <div class="modal-footer"><button class="btn btn-secondary" data-dismiss="modal">Close</button></div>
+    </div>
+  </div>
+</div>
+<!-- Veg Starters Modal -->
+<div class="modal fade" id="menuModalVegStarters" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Veg Starters</h5>
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="row">
+          <div class="col-6 col-md-4 mb-3"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2o3PghexcMxeh3ac-TydunN9Rw4SyV8MCXg&s" class="w-100 menu-modal-img mb-1"/><h6>Paneer Tikka</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://herbsandflour.com/wp-content/uploads/2023/10/Crispy-Vegetable-Spring-Rolls-Recipe.jpg" class="w-100 menu-modal-img mb-1"/><h6>Veg Spring Roll</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRIwdaAPfcb3Lz1bblwXMidsOUV7oTTC_LKVOgwXQU1OIGxMIQUR7WAyRLbkTQz5ONKBZXu__s50Dx0aYSAvZV4HZpQXoyH8TQALHA70Ngch57tvCznToeGHm6ge_gobPD1ZJ9SAu-aA/s1600/chilli+corn.jpeg" class="w-100 menu-modal-img mb-1"/><h6>Corn Chilli</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAQbGAgEU8w3kPuUL0a6ZxSczP1QtQOdPHHw&s" class="w-100 menu-modal-img mb-1"/><h6>Veg Manchurian</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://www.shutterstock.com/image-photo/suppli-al-telefono-made-simple-600nw-2399897891.jpg" class="w-100 menu-modal-img mb-1"/><h6>Cheese Balls</h6></div>
+        </div>
+      </div>
+      <div class="modal-footer"><button class="btn btn-secondary" data-dismiss="modal">Close</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- Soups Modal -->
+<div class="modal fade" id="menuModalSoups" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Soups</h5>
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="row">
+          <div class="col-6 col-md-4 mb-3"><img src="https://sinfullyspicy.com/wp-content/uploads/2024/09/2-2.jpg" class="w-100 menu-modal-img mb-1"/><h6>Tomato Soup</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyU-kH7SnnT_iljcGgFeu7Ly6STlgo1n490A&s" class="w-100 menu-modal-img mb-1"/><h6>Chicken Soup</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://ranveerbrar.com/wp-content/uploads/2021/02/Manchow-soup_Fotor-scaled.jpg" class="w-100 menu-modal-img mb-1"/><h6>Veg Manchow</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://masalachilli.com/wp-content/uploads/2021/07/Hot-and-Sour-Soup-3.jpg" class="w-100 menu-modal-img mb-1"/><h6>Hot & Sour</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2n30BT46LHVOUTjlo57J9X4UY1pbnV4wDuw&s" class="w-100 menu-modal-img mb-1"/><h6>Mushroom Soup</h6></div>
+        </div>
+      </div>
+      <div class="modal-footer"><button class="btn btn-secondary" data-dismiss="modal">Close</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- Fish & Seafood Modal -->
+<div class="modal fade" id="menuModalFishSeafood" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Fish & Seafood</h5>
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="row">
+          <div class="col-6 col-md-4 mb-3"><img src="https://rumkisgoldenspoon.com/wp-content/uploads/2022/08/Prawn-masala-recipe.jpg" class="w-100 menu-modal-img mb-1"/><h6>Prawn Masala</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVWKHa2Vf9FeH70gsR-6k6v5SSnrPdX-N3NA&s" class="w-100 menu-modal-img  mb-1"/><h6>Grilled Fish</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDePYm5DwGREcVU_UUmnB3B3Svg5P9-AvkNA&s" class="w-100 mb-1 menu-modal-img"/><h6>Fried Calamari</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://www.thefooddictator.com/wp-content/uploads/2016/08/Jaffna-Style-Crab-Curry.jpg" class="w-100 mb-1 menu-modal-img"/><h6>Crab Curry</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHncuiZ7FeYnY0BomsT-bu36Q6slZWcbl5yw&s" class="w-100 mb-1 menu-modal-img"/><h6>Fish Fry</h6></div>
+        </div>
+      </div>
+      <div class="modal-footer"><button class="btn btn-secondary" data-dismiss="modal">Close</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- Main Course Modal -->
+<div class="modal fade" id="menuModalMainCourse" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Main Course</h5>
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="row">
+          <div class="col-6 col-md-4 mb-3"><img src="https://vismaifood.com/storage/app/uploads/public/980/eb9/ed6/thumb__1200_0_0_0_auto.jpg" class="w-100 mb-1 menu-modal-img"/><h6>Hyderabadi Biryani</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://www.cubesnjuliennes.com/wp-content/uploads/2020/07/Instant-Pot-Chicken-Curry-Recipe.jpg" class="w-100 mb-1 menu-modal-img"/><h6>Chicken Curry</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2022/11/mutton-curry.webp" class="w-100 mb-1 menu-modal-img"/><h6>Mutton Curry</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2014/11/paneer-butter-masala-recipe-2-500x500.jpg" class="w-100 mb-1 menu-modal-img"/><h6>Paneer Butter Masala</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://i.pinimg.com/736x/49/b1/82/49b1827d3eece7336c539cc29b710f5a.jpg" class="w-100 mb-1 menu-modal-img"/><h6>Veg Biryani</h6></div>
+        </div>
+      </div>
+      <div class="modal-footer"><button class="btn btn-secondary" data-dismiss="modal">Close</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- Noodles Modal -->
+<div class="modal fade" id="menuModalNoodles" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Noodles</h5>
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="row">
+          <div class="col-6 col-md-4 mb-3"><img src="https://www.cubesnjuliennes.com/wp-content/uploads/2020/06/Spicy-Chicken-Hakka-Noodles-Recipe.jpg" class="w-100 mb-1 menu-modal-img"/><h6>Hakka Noodles</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://i.pinimg.com/736x/35/9d/28/359d28299cfbf2e050ddf80c0d05b008.jpg" class="w-100 mb-1 menu-modal-img"/><h6>Veg Noodles</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2017/11/chicken-noodles.jpg" class="w-100 mb-1 menu-modal-img"/><h6>Chicken Noodles</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2022/07/egg-fried-noodles-recipe.jpg" class="w-100 mb-1 menu-modal-img"/><h6>Egg Noodles</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://www.cookwithmanali.com/wp-content/uploads/2021/08/Schezwan-Noodles-500x500.jpg" class="w-100 mb-1 menu-modal-img"/><h6>Schezwan Noodles</h6></div>
+        </div>
+      </div>
+      <div class="modal-footer"><button class="btn btn-secondary" data-dismiss="modal">Close</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- Salads Modal -->
+<div class="modal fade" id="menuModalSalads" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Salads</h5>
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="row">
+          <div class="col-6 col-md-4 mb-3"><img src="https://i2.wp.com/www.downshiftology.com/wp-content/uploads/2018/08/Greek-Salad-main.jpg" class="w-100 mb-1 menu-modal-img"/><h6>Greek Salad</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://cdn.loveandlemons.com/wp-content/uploads/2024/12/caesar-salad.jpg" class="w-100 mb-1 menu-modal-img"/><h6>Caesar Salad</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo1bEkPE7L-IiLAJN9tCD1ZUBPsEkqSwgwvg&s" class="w-100 mb-1 menu-modal-img"/><h6>Fruit Salad</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbLS8jWlVh48Ut88kisxI2Psq3imHs0BORsg&s" class="w-100 mb-1 menu-modal-img"/><h6>Pasta Salad</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://www.cookingclassy.com/wp-content/uploads/2018/06/coleslaw-recipe-2.jpg" class="w-100 mb-1 menu-modal-img"/><h6>Coleslaw</h6></div>
+        </div>
+      </div>
+      <div class="modal-footer"><button class="btn btn-secondary" data-dismiss="modal">Close</button></div>
+    </div>
+  </div>
+</div>
+<!-- Desserts Modal -->
+<div class="modal fade" id="menuModalDesserts" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Desserts</h5>
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="row">
+            <div class="col-6 col-md-4 mb-3"><img src="https://daddysbakery.in/wp-content/uploads/2019/01/Choco-Lava-Cake.jpg" class="w-100 mb-1 menu-modal-img "/><h6>Chocolate cake</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://media.gettyimages.com/id/157472912/photo/ice-cream-composition-on-a-bowl.jpg?s=612x612&w=gi&k=20&c=AniWX1OhaarUxCkgjUoKiA3bKVllK0upCylW6Z0PCMQ=" class="w-100 mb-1 menu-modal-img"/><h6>Ice Cream</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVYMLPCXOeSQwLdcmldOILUS9j-y8-LJFpWg&s" class="w-100 mb-1 menu-modal-img"/><h6>Brownie</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://i0.wp.com/www.chitrasfoodbook.com/wp-content/uploads/2016/10/gulab-jamun-using-mix.jpg?w=1200&ssl=1" class="w-100 mb-1 menu-modal-img"/><h6>Gulab Jamun</h6></div>
+          <div class="col-6 col-md-4 mb-3"><img src="https://plus.unsplash.com/premium_photo-1722686461601-b2a018a4213b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y2hlZXNlY2FrZXxlbnwwfHwwfHx8MA%3D%3D&fm=jpg&q=60&w=3000" class="w-100 mb-1 menu-modal-img"/><h6>Cheesecake</h6></div>
+        </div>
+      </div>
+      <div class="modal-footer"><button class="btn btn-secondary" data-dismiss="modal">Close</button></div>
+    </div>
+  </div>
+</div>
+    </div>
+    <div class="healthy-food-section pt-5 pb-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-5">
+            <div class="text-center">
+              <img
+                src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/healthy-food-plate-img.png"
+                class="healthy-food-section-img"
+              />
+            </div>
+          </div>
+          <div class="col-12 col-md-7">
+            <h1 class="healthy-food-section-heading">
+              Fresh, Healthy, Organic, Delicious Fruits
+            </h1>
+            <p class="healthy-food-section-description">
+              Say no to harmful chemicals and go fully organic with our range of
+              fresh fruits and veggies. Pamper your body and your senses with
+              the true and unadulterated gifts from mother nature. with the true
+              and unadulterated gifts from mother nature.
+            </p>
+            <button class="custom-button">Watch Video</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="delivery-and-payment-section pt-5 pb-5" id="deliveryPaymentSection">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-5 order-1 order-md-2">
+            <div class="text-center">
+              <img
+                src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/delivery-payment-section-img.png"
+                class="delivery-and-payment-section-img"
+              />
+            </div>
+          </div>
+          <div class="col-12 col-md-7 order-2 order-md-1">
+            <h1 class="delivery-and-payment-section-heading">
+              Delivery and Payment
+            </h1>
+            <p class="delivery-and-payment-section-description">
+              Enjoy hassle-free payment with the plenitude of payment options
+              available for you. Get live tracking and locate your food on a
+              live map. It's quite a sight to see your food arrive to your door.
+              Plus, you get a 5% discount on every order every time you pay
+              online.
+            </p>
+            <button class="custom-button">Order Now</button>
+            <div class="mt-3">
+              <img
+                src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/visa-card-img.png"
+                class="payment-card-img"
+              />
+              <img
+                src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/master-card-img.png"
+                class="payment-card-img"
+              />
+              <img
+                src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/paypal-card-img.png"
+                class="payment-card-img"
+              />
+              <img
+                src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/american-express-img.png"
+                class="payment-card-img"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="thanking-customers-section pt-5 pb-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-7 d-flex flex-column justify-content-center">
+            <h1 class="thanking-customers-section-heading">
+              Thank you for being a valuable customer to us.
+            </h1>
+            <p class="thanking-customers-section-description">
+              We have a surprise gift for you
+            </p>
+            <div class="d-md-none">
+              <img
+                src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/thanking-customers-section-img.png"
+                class="thanking-customers-section-img"
+              />
+            </div>
+            <div>
+              <button type="button" class="custom-button" data-toggle="modal" data-target="#exampleModal">
+                Redeem Gift
+              </button>
+              <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog mt-5">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h5 class="modal-title thanking-customers-section-modal-title" id="exampleModalLabel">
+                        Gift Voucher
+                      </h5>
+                      <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                      </button>
+                    </div>
+                    <div class="modal-body">
+                      <img
+                        src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/gift-voucher-img.png"
+                        class="w-100"
+                      />
+                    </div>
+                    <div class="modal-footer">
+                      <button type="button" class="btn btn-secondary" data-dismiss="modal">
+                        Close
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-5 d-none d-md-block">
+            <img
+              src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/thanking-customers-section-img.png"
+              class="thanking-customers-section-img"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="follow-us-section pt-5 pb-5" id="followUsSection">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <h1 class="follow-us-section-heading">Follow Us</h1>
+          </div>
+          <div class="col-12">
+            <div class="d-flex flex-row justify-content-center">
+              <div class="follow-us-icon-container">
+                <i class="fab fa-twitter icon"></i>
+              </div>
+              <div class="follow-us-icon-container">
+                <i class="fab fa-instagram icon"></i>
+              </div>
+              <div class="follow-us-icon-container">
+                <i class="fab fa-facebook icon"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-section pt-5 pb-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center">
+            <img
+              src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/food-munch-logo-light.png"
+              class="food-munch-logo"
+            />
+            <h1 class="footer-section-mail-id">orderfood@foodmunch.com</h1>
+            <p class="footer-section-address">
+              123 Ayur Vigyan Nagar, New Delhi, India.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
